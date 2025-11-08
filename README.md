@@ -2,6 +2,8 @@
 
 A Spring Boot-based Inventory Management System that provides REST APIs for managing inventory items.
 
+Repository: The-Inventory-Management (merged remote README)
+
 ## Features
 
 - Add new inventory items with validation
